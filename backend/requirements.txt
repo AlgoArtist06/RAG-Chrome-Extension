@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain-huggingface
+huggingface_hub
+youtube-transcript-api
+langchain-community
+faiss-cpu
+tiktoken
+python-dotenv

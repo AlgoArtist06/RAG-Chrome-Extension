@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Llama RAG Chat</title>
+    <link rel="stylesheet" type="text/css" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- header -->
+        <div class="header">
+            <h2>✨ Llama RAG</h2>
+            <span id="status-badge" class="status-badge">Idle</span>
+        </div>
+
+        <!-- Main Content -->
+        <div id="main-view">
+
+            <!-- Init Screen -->
+            <div id="init-screen" class="init-screen">
+                <div class="init-icon">📺</div>
+                <p>Chat with this video using<br>Llama-3.3-70B AI</p>
+                <button id="init-btn" class="init-btn">Initialize Video</button>
+            </div>
+
+            <!-- Chat Screen -->
+            <div id="chat-view">
+                <div id="messages"></div>
+                <div class="input-area">
+                    <input type="text" id="user-input" placeholder="Ask a question..." autocomplete="off" />
+                    <button id="send-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
